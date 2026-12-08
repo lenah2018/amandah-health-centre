@@ -1,2 +1,36 @@
-# amandah-health-centre
-A responsive healthcare website demonstration project built with HTML, CSS and JavaScript, featuring healthcare services, appointment enquiries, Gmail and WhatsApp contact links.
+
+# Amandah Health Centre
+
+Amandah Health Centre is a demonstration healthcare website designed to present healthcare services and provide visitors with contact and appointment enquiry information.
+
+## Website Features
+
+- Homepage with an introduction to the health centre
+- Healthcare services section
+- Outpatient care information
+- Maternal health information
+- Laboratory services
+- Pharmacy services
+- Contact information
+- Appointment enquiry form
+- Responsive design for mobile and desktop screens
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Live Website
+
+https://lenah2018.github.io/amandah-health-centre/
+
+## Developer
+
+Lenah Auma
+
+Email: lenahauma95@gmail.com
+
+GitHub: https://github.com/lenah2018
+
+Thank you for visiting!
