@@ -34,3 +34,10 @@ Email: lenahauma95@gmail.com
 GitHub: https://github.com/lenah2018
 
 Thank you for visiting!
+
+
+## Website Preview
+
+Explore the live Amandah Health Centre demonstration website:
+
+[Visit Amandah Health Centre](https://lenah2018.github.io/amandah-health-centre/)
