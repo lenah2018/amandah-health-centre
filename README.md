@@ -41,3 +41,4 @@ Thank you for visiting!
 Explore the live Amandah Health Centre demonstration website:
 
 [Visit Amandah Health Centre](https://lenah2018.github.io/amandah-health-centre/)
+![Amandah Health Centre Website Preview](amandah-health-centre-preview.png)
